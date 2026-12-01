@@ -1,16 +1,16 @@
-## Hi there 👋
+# Oi, eu sou a Fabiana Nascimento!
 
-<!--
-**Fabi-gif/Fabi-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou desenvolvedora de software, formada em Análise e Desenvolvimento de Sistemas e graduanda em Inteligência Artificial na UNICID. Minha experiência reúne desenvolvimento web e IA generativa aplicada à análise de documentos.
 
-Here are some ideas to get you started:
+## IA generativa na análise de contratos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Na V2 Integradora de Soluções, desenvolvi uma aplicação em Python para consultar, comparar e auditar contratos em PDF. Dividi os documentos em trechos por significado e usei embeddings e busca vetorial para recuperar as passagens relevantes para cada consulta.
+
+Com esses trechos como contexto, integrei o Google Gemini ao fluxo de geração de respostas (RAG). Trabalhei nos prompts para identificar inconsistências e permitir que a pessoa responsável pela análise conferisse a resposta no contrato de origem.
+
+## Desenvolvimento web
+
+- **React e JavaScript** — Na Speedwagon, desenvolvi funcionalidades com Material UI, integrei serviços e corrigi falhas em aplicações web. Também escrevi e mantive testes unitários com Jest.
+- **WordPress e e-commerce** — Na Pin-Up, customizei interfaces com HTML, CSS e JavaScript e melhorei o cadastro de produtos, imagens e especificações no painel administrativo.
+
+[Vamos conversar no LinkedIn](https://www.linkedin.com/in/fabiana-ferreira-nascimento/)

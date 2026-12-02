@@ -10,7 +10,7 @@ Com esses trechos como contexto, integrei o Google Gemini ao fluxo de geração 
 
 ## Desenvolvimento web
 
-- **React e JavaScript** — Na Speedwagon, desenvolvi funcionalidades com Material UI, integrei serviços e corrigi falhas em aplicações web. Também escrevi e mantive testes unitários com Jest.
+- **React e JavaScript** — Em 2026, atuei como freelancer na Speedwagon. Desenvolvi funcionalidades com Material UI, integrei serviços e corrigi falhas em aplicações web. Também escrevi e mantive testes unitários com Jest.
 - **WordPress e e-commerce** — Na Pin-Up, customizei interfaces com HTML, CSS e JavaScript e melhorei o cadastro de produtos, imagens e especificações no painel administrativo.
 
 [Vamos conversar no LinkedIn](https://www.linkedin.com/in/fabiana-ferreira-nascimento/)

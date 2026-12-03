@@ -1,16 +1,14 @@
 # Oi, eu sou a Fabiana Nascimento!
 
-Sou desenvolvedora de software, formada em Análise e Desenvolvimento de Sistemas e graduanda em Inteligência Artificial na UNICID. Minha experiência reúne desenvolvimento web e IA generativa aplicada à análise de documentos.
-
-## IA generativa na análise de contratos
-
-Na V2 Integradora de Soluções, desenvolvi uma aplicação em Python para consultar, comparar e auditar contratos em PDF. Dividi os documentos em trechos por significado e usei embeddings e busca vetorial para recuperar as passagens relevantes para cada consulta.
-
-Com esses trechos como contexto, integrei o Google Gemini ao fluxo de geração de respostas (RAG). Trabalhei nos prompts para identificar inconsistências e permitir que a pessoa responsável pela análise conferisse a resposta no contrato de origem.
+Sou desenvolvedora de software, formada em Análise e Desenvolvimento de Sistemas e graduanda em Inteligência Artificial na UNICID. Trabalho com desenvolvimento web e IA aplicada à análise de documentos.
 
 ## Desenvolvimento web
 
-- **React e JavaScript** — Em 2026, atuei como freelancer na Speedwagon. Desenvolvi funcionalidades com Material UI, integrei serviços e corrigi falhas em aplicações web. Também escrevi e mantive testes unitários com Jest.
-- **WordPress e e-commerce** — Na Pin-Up, customizei interfaces com HTML, CSS e JavaScript e melhorei o cadastro de produtos, imagens e especificações no painel administrativo.
+- **React, JavaScript, Material UI e Jest** — Na Speedwagon, desenvolvi funcionalidades, integrei serviços, corrigi falhas e mantive testes unitários.
+- **WordPress, HTML e CSS** — Na Pin-Up, customizei interfaces de e-commerce e melhorei o cadastro de produtos no painel administrativo.
+
+## Inteligência artificial aplicada
+
+Na V2 Integradora de Soluções, trabalhei em uma aplicação em desenvolvimento para consultar e comparar contratos em PDF. Usei Python, Google Gemini e RAG para recuperar cláusulas relevantes com embeddings e busca vetorial. As respostas indicavam os trechos usados como fonte para facilitar a conferência no documento original.
 
 [Vamos conversar no LinkedIn](https://www.linkedin.com/in/fabiana-ferreira-nascimento/)

@@ -2,6 +2,12 @@
 
 Sou desenvolvedora de software, formada em Análise e Desenvolvimento de Sistemas e graduanda em Inteligência Artificial na UNICID. Trabalho com desenvolvimento web e IA aplicada à análise de documentos.
 
+## Meu currículo interativo
+
+Reuni minhas experiências em um site feito com React, com filtros por área, temas claro e escuro e uma versão em PDF.
+
+[Ver currículo online](https://fabi-gif.github.io/curriculo-interativo/) · [Ver código](https://github.com/Fabi-gif/curriculo-interativo)
+
 ## Desenvolvimento web
 
 - **React, JavaScript, Material UI e Jest** — Na Speedwagon, desenvolvi funcionalidades, integrei serviços, corrigi falhas e mantive testes unitários.

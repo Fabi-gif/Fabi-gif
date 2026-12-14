@@ -4,6 +4,8 @@ Sou desenvolvedora de software. Concluí o tecnólogo em Análise e Desenvolvime
 
 ## Cérebro de Licitações
 
+[![Testes do Cérebro de Licitações](https://github.com/Fabi-gif/cerebro-de-licitacoes/actions/workflows/validar.yml/badge.svg?branch=main)](https://github.com/Fabi-gif/cerebro-de-licitacoes/actions/workflows/validar.yml)
+
 Na V2 Integradora de Soluções, desenvolvi um protótipo para ajudar quem lê editais de licitação a identificar requisitos técnicos e comparar especificações. Usei Python para integrar a API do Google Gemini e SQL para consultar e conferir os dados no SQLite.
 
 O protótipo automatiza parte da triagem dos documentos, reúne evidências para revisão e gera planilhas de apoio à análise. O projeto está em desenvolvimento. Realizei testes exploratórios para conferir seu funcionamento.
@@ -17,6 +19,8 @@ O protótipo automatiza parte da triagem dos documentos, reúne evidências para
 - **Pin-Up** — Desenvolvi interfaces de e-commerce em WordPress com HTML, CSS e JavaScript. Aprimorei o painel administrativo e organizei as informações dos produtos para facilitar a manutenção do catálogo.
 
 ## Meu currículo interativo
+
+[![Testes do Currículo Interativo](https://github.com/Fabi-gif/curriculo-interativo/actions/workflows/validar.yml/badge.svg?branch=main)](https://github.com/Fabi-gif/curriculo-interativo/actions/workflows/validar.yml)
 
 Reuni minhas experiências em um site feito com React, com filtros por área, temas claro e escuro e uma versão em PDF.
 

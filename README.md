@@ -8,6 +8,8 @@ Na V2 Integradora de Soluções, desenvolvi um protótipo para ajudar quem lê e
 
 O protótipo automatiza parte da triagem dos documentos, reúne evidências para revisão e gera planilhas de apoio à análise. O projeto está em desenvolvimento. Realizei testes exploratórios para conferir seu funcionamento.
 
+[Testar o painel](https://cerebro-de-licitacoes.fabieana.chatgpt.site) · [Ver código](https://github.com/Fabi-gif/cerebro-de-licitacoes)
+
 ## Desenvolvimento web e suporte técnico
 
 - **Speedwagon Serviço e Informática** — Como desenvolvedora front-end freelancer, mantive interfaces em React e JavaScript, corrigi bugs e integrei APIs REST. Escrevi e mantive testes unitários com Jest.
